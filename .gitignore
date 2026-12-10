@@ -1,0 +1,22 @@
+# secrets
+.env
+*.key
+
+# runtime output
+traces/raw/*
+!traces/raw/.gitkeep
+experiments/smoke/
+experiments/runs/
+provider-tap/requests.jsonl
+
+# python / node
+__pycache__/
+*.pyc
+node_modules/
+
+# pristine upstream checkouts (pinned separately via research.lock.json)
+upstream/
+
+# os
+.DS_Store
+Thumbs.db

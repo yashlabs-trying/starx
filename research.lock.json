@@ -1,0 +1,77 @@
+{
+  "schema": "baton.research.lock.v1",
+  "generated": "2026-12-10T15:42:24+00:00",
+  "host": {
+    "os": "Windows 11 Home Single Language",
+    "cpu": "11th Gen Intel i5-1155G7",
+    "ram_gb": 15.7,
+    "shell": "PowerShell 5.1",
+    "wsl": "Ubuntu (installed, stopped)"
+  },
+  "model_gateway": {
+    "base_url": "https://opencode.ai/inference/go/openai/v1",
+    "provider_id": "opencode-go",
+    "requires_header": "x-opencode-session",
+    "primary_model": "deepseek-v4-pro",
+    "key_source": ".env (gitignored)"
+  },
+  "agents": [
+    {
+      "id": "opencode",
+      "repo": "anomalyco/opencode",
+      "default_branch": "dev",
+      "pinned_sha": "da5e8f154c3dd382ac84016bd6efefdeb9ca3f47",
+      "license": "MIT",
+      "installed_version": "1.19.0",
+      "install_method": "winget/npm global (opencode-ai)",
+      "benchmarked": true,
+      "gateway_path": "native opencode-go provider"
+    },
+    {
+      "id": "kilo",
+      "repo": "Kilo-Org/kilocode",
+      "default_branch": "main",
+      "pinned_sha": "ab82cc1e44dedcca6280cf30f57e539e9ffa266b",
+      "license": "MIT",
+      "installed_version": "7.8.40",
+      "install_method": "npm global (@kilocode/cli)",
+      "benchmarked": true,
+      "gateway_path": "native opencode-go provider (opencode fork)"
+    },
+    {
+      "id": "pi",
+      "repo": "earendil-works/pi",
+      "default_branch": "main",
+      "pinned_sha": "954f668ed9ba90b875d667bf08e1a04029237d2f",
+      "license": "MIT",
+      "installed_package": "@mariozechner/pi-coding-agent",
+      "installed_version": "0.73.1",
+      "install_method": "npm global",
+      "benchmarked": true,
+      "gateway_path": "custom provider extension -> local provider-tap",
+      "note": "Installed package is @mariozechner/pi-coding-agent 0.73.1, which is NOT the brief's earendil-works/pi. Benchmarked the installed package. earendil-works/pi SHA recorded for reference only."
+    },
+    {
+      "id": "hermes",
+      "repo": "NousResearch/hermes-agent",
+      "default_branch": "main",
+      "pinned_sha": "b9a2fbea71ba5c75f98137e6a733c3f0f9a119dd",
+      "license": "NOASSERTION",
+      "installed_version": null,
+      "install_method": "not installed",
+      "benchmarked": false,
+      "blocker": "Repository is ~1.68 GB; shallow clone did not complete the working tree in-session."
+    },
+    {
+      "id": "goose",
+      "repo": "aaif-goose/goose",
+      "default_branch": "main",
+      "pinned_sha": "1e8021b9d08d997240476e260dbf1ffa71e63626",
+      "license": "Apache-2.0",
+      "installed_version": "present (~/.local/bin/goose.exe)",
+      "install_method": "pre-installed binary",
+      "benchmarked": false,
+      "blocker": "Host Windows Application Control policy blocks execution of goose.exe (verified)."
+    }
+  ]
+}

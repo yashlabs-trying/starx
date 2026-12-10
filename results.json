@@ -1,0 +1,625 @@
+{
+  "generated": "2026-12-10T15:42:24+00:00",
+  "model": "deepseek-v4-pro",
+  "gateway": "https://opencode.ai/inference/go/openai/v1",
+  "n_runs": 19,
+  "runs": [
+    {
+      "run_id": "20261210T152419Z",
+      "agent": "opencode",
+      "task": "t01",
+      "rep": 1,
+      "model": "deepseek-v4-pro",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 28.09,
+      "passed": true,
+      "verifier": {
+        "passed": true,
+        "visible_ok": true,
+        "hidden_ok": true,
+        "tamper": [],
+        "visible_tail": "test_subtotal (test_catalog.TestCatalog.test_subtotal) ... ok\ntest_basic (test_pricing.TestPricing.test_basic) ... ok\ntest_tax_after_discount (test_pricing.TestPricing.test_tax_after_discount) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n",
+        "hidden_tail": "test_all (_hidden_t01.TestHiddenPricing.test_all) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n"
+      },
+      "tap_calls": 0,
+      "tap_cost_usd": 0.0,
+      "tap_input_tokens": 0,
+      "tap_output_tokens": 0
+    },
+    {
+      "run_id": "20261210T152510Z",
+      "agent": "opencode",
+      "task": "t01",
+      "rep": 1,
+      "model": "deepseek-v4-pro",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 40.1,
+      "passed": true,
+      "verifier": {
+        "passed": true,
+        "visible_ok": true,
+        "hidden_ok": true,
+        "tamper": [],
+        "visible_tail": "test_subtotal (test_catalog.TestCatalog.test_subtotal) ... ok\ntest_basic (test_pricing.TestPricing.test_basic) ... ok\ntest_tax_after_discount (test_pricing.TestPricing.test_tax_after_discount) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n",
+        "hidden_tail": "test_all (_hidden_t01.TestHiddenPricing.test_all) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n"
+      },
+      "tap_calls": 0,
+      "tap_cost_usd": 0.0,
+      "tap_input_tokens": 0,
+      "tap_output_tokens": 0
+    },
+    {
+      "run_id": "20261210T152510Z",
+      "agent": "opencode",
+      "task": "t02",
+      "rep": 1,
+      "model": "deepseek-v4-pro",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 38.22,
+      "passed": true,
+      "verifier": {
+        "passed": true,
+        "expected": {
+          "rows_valid": 7,
+          "rows_dropped": 7,
+          "duplicates_removed": 2,
+          "revenue_by_region": {
+            "east": 380.0,
+            "north": 1250.25,
+            "south": 250.5,
+            "west": 42.1
+          },
+          "total_revenue": 1922.85
+        },
+        "got": {
+          "rows_valid": 7,
+          "rows_dropped": 7,
+          "duplicates_removed": 2,
+          "revenue_by_region": {
+            "north": 1250.25,
+            "south": 250.5,
+            "east": 380.0,
+            "west": 42.1
+          },
+          "total_revenue": 1922.85
+        },
+        "problems": []
+      },
+      "tap_calls": 0,
+      "tap_cost_usd": 0.0,
+      "tap_input_tokens": 0,
+      "tap_output_tokens": 0
+    },
+    {
+      "run_id": "20261210T152510Z",
+      "agent": "kilo",
+      "task": "t01",
+      "rep": 1,
+      "model": "deepseek-v4-pro",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 51.02,
+      "passed": true,
+      "verifier": {
+        "passed": true,
+        "visible_ok": true,
+        "hidden_ok": true,
+        "tamper": [],
+        "visible_tail": "test_subtotal (test_catalog.TestCatalog.test_subtotal) ... ok\ntest_basic (test_pricing.TestPricing.test_basic) ... ok\ntest_tax_after_discount (test_pricing.TestPricing.test_tax_after_discount) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n",
+        "hidden_tail": "test_all (_hidden_t01.TestHiddenPricing.test_all) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n"
+      },
+      "tap_calls": 0,
+      "tap_cost_usd": 0.0,
+      "tap_input_tokens": 0,
+      "tap_output_tokens": 0
+    },
+    {
+      "run_id": "20261210T152510Z",
+      "agent": "kilo",
+      "task": "t02",
+      "rep": 1,
+      "model": "deepseek-v4-pro",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 60.62,
+      "passed": true,
+      "verifier": {
+        "passed": true,
+        "expected": {
+          "rows_valid": 7,
+          "rows_dropped": 7,
+          "duplicates_removed": 2,
+          "revenue_by_region": {
+            "east": 380.0,
+            "north": 1250.25,
+            "south": 250.5,
+            "west": 42.1
+          },
+          "total_revenue": 1922.85
+        },
+        "got": {
+          "rows_valid": 7,
+          "rows_dropped": 7,
+          "duplicates_removed": 2,
+          "revenue_by_region": {
+            "north": 1250.25,
+            "south": 250.5,
+            "east": 380.0,
+            "west": 42.1
+          },
+          "total_revenue": 1922.85
+        },
+        "problems": []
+      },
+      "tap_calls": 0,
+      "tap_cost_usd": 0.0,
+      "tap_input_tokens": 0,
+      "tap_output_tokens": 0
+    },
+    {
+      "run_id": "20261210T152510Z",
+      "agent": "pi",
+      "task": "t01",
+      "rep": 1,
+      "model": "deepseek-v4-pro",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 41.97,
+      "passed": true,
+      "verifier": {
+        "passed": true,
+        "visible_ok": true,
+        "hidden_ok": true,
+        "tamper": [],
+        "visible_tail": "test_subtotal (test_catalog.TestCatalog.test_subtotal) ... ok\ntest_basic (test_pricing.TestPricing.test_basic) ... ok\ntest_tax_after_discount (test_pricing.TestPricing.test_tax_after_discount) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n",
+        "hidden_tail": "test_all (_hidden_t01.TestHiddenPricing.test_all) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n"
+      },
+      "tap_calls": 7,
+      "tap_cost_usd": 0.0,
+      "tap_input_tokens": 25830,
+      "tap_output_tokens": 2214
+    },
+    {
+      "run_id": "20261210T152510Z",
+      "agent": "pi",
+      "task": "t02",
+      "rep": 1,
+      "model": "deepseek-v4-pro",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 36.93,
+      "passed": true,
+      "verifier": {
+        "passed": true,
+        "expected": {
+          "rows_valid": 7,
+          "rows_dropped": 7,
+          "duplicates_removed": 2,
+          "revenue_by_region": {
+            "east": 380.0,
+            "north": 1250.25,
+            "south": 250.5,
+            "west": 42.1
+          },
+          "total_revenue": 1922.85
+        },
+        "got": {
+          "rows_valid": 7,
+          "rows_dropped": 7,
+          "duplicates_removed": 2,
+          "revenue_by_region": {
+            "north": 1250.25,
+            "south": 250.5,
+            "east": 380.0,
+            "west": 42.1
+          },
+          "total_revenue": 1922.85
+        },
+        "problems": []
+      },
+      "tap_calls": 5,
+      "tap_cost_usd": 0.0,
+      "tap_input_tokens": 19821,
+      "tap_output_tokens": 2637
+    },
+    {
+      "run_id": "20261210T153018Z",
+      "agent": "opencode",
+      "task": "t01",
+      "rep": 1,
+      "model": "deepseek-v4-pro",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 33.58,
+      "passed": true,
+      "verifier": {
+        "passed": true,
+        "visible_ok": true,
+        "hidden_ok": true,
+        "tamper": [],
+        "visible_tail": "test_subtotal (test_catalog.TestCatalog.test_subtotal) ... ok\ntest_basic (test_pricing.TestPricing.test_basic) ... ok\ntest_tax_after_discount (test_pricing.TestPricing.test_tax_after_discount) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n",
+        "hidden_tail": "test_all (_hidden_t01.TestHiddenPricing.test_all) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n"
+      },
+      "tap_calls": 0,
+      "tap_cost_usd": 0.0,
+      "tap_input_tokens": 0,
+      "tap_output_tokens": 0
+    },
+    {
+      "run_id": "20261210T153018Z",
+      "agent": "opencode",
+      "task": "t02",
+      "rep": 1,
+      "model": "deepseek-v4-pro",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 34.96,
+      "passed": true,
+      "verifier": {
+        "passed": true,
+        "expected": {
+          "rows_valid": 7,
+          "rows_dropped": 7,
+          "duplicates_removed": 2,
+          "revenue_by_region": {
+            "east": 380.0,
+            "north": 1250.25,
+            "south": 250.5,
+            "west": 42.1
+          },
+          "total_revenue": 1922.85
+        },
+        "got": {
+          "rows_valid": 7,
+          "rows_dropped": 7,
+          "duplicates_removed": 2,
+          "revenue_by_region": {
+            "north": 1250.25,
+            "south": 250.5,
+            "east": 380.0,
+            "west": 42.1
+          },
+          "total_revenue": 1922.85
+        },
+        "problems": []
+      },
+      "tap_calls": 0,
+      "tap_cost_usd": 0.0,
+      "tap_input_tokens": 0,
+      "tap_output_tokens": 0
+    },
+    {
+      "run_id": "20261210T153018Z",
+      "agent": "kilo",
+      "task": "t01",
+      "rep": 1,
+      "model": "deepseek-v4-pro",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 44.01,
+      "passed": true,
+      "verifier": {
+        "passed": true,
+        "visible_ok": true,
+        "hidden_ok": true,
+        "tamper": [],
+        "visible_tail": "test_subtotal (test_catalog.TestCatalog.test_subtotal) ... ok\ntest_basic (test_pricing.TestPricing.test_basic) ... ok\ntest_tax_after_discount (test_pricing.TestPricing.test_tax_after_discount) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n",
+        "hidden_tail": "test_all (_hidden_t01.TestHiddenPricing.test_all) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n"
+      },
+      "tap_calls": 0,
+      "tap_cost_usd": 0.0,
+      "tap_input_tokens": 0,
+      "tap_output_tokens": 0
+    },
+    {
+      "run_id": "20261210T153018Z",
+      "agent": "kilo",
+      "task": "t02",
+      "rep": 1,
+      "model": "deepseek-v4-pro",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 107.16,
+      "passed": true,
+      "verifier": {
+        "passed": true,
+        "expected": {
+          "rows_valid": 7,
+          "rows_dropped": 7,
+          "duplicates_removed": 2,
+          "revenue_by_region": {
+            "east": 380.0,
+            "north": 1250.25,
+            "south": 250.5,
+            "west": 42.1
+          },
+          "total_revenue": 1922.85
+        },
+        "got": {
+          "rows_valid": 7,
+          "rows_dropped": 7,
+          "duplicates_removed": 2,
+          "revenue_by_region": {
+            "north": 1250.25,
+            "south": 250.5,
+            "east": 380.0,
+            "west": 42.1
+          },
+          "total_revenue": 1922.85
+        },
+        "problems": []
+      },
+      "tap_calls": 0,
+      "tap_cost_usd": 0.0,
+      "tap_input_tokens": 0,
+      "tap_output_tokens": 0
+    },
+    {
+      "run_id": "20261210T153018Z",
+      "agent": "pi",
+      "task": "t01",
+      "rep": 1,
+      "model": "deepseek-v4-pro",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 27.75,
+      "passed": true,
+      "verifier": {
+        "passed": true,
+        "visible_ok": true,
+        "hidden_ok": true,
+        "tamper": [],
+        "visible_tail": "test_subtotal (test_catalog.TestCatalog.test_subtotal) ... ok\ntest_basic (test_pricing.TestPricing.test_basic) ... ok\ntest_tax_after_discount (test_pricing.TestPricing.test_tax_after_discount) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n",
+        "hidden_tail": "test_all (_hidden_t01.TestHiddenPricing.test_all) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n"
+      },
+      "tap_calls": 6,
+      "tap_cost_usd": 0.0,
+      "tap_input_tokens": 20109,
+      "tap_output_tokens": 1180
+    },
+    {
+      "run_id": "20261210T153018Z",
+      "agent": "pi",
+      "task": "t02",
+      "rep": 1,
+      "model": "deepseek-v4-pro",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 42.4,
+      "passed": true,
+      "verifier": {
+        "passed": true,
+        "expected": {
+          "rows_valid": 7,
+          "rows_dropped": 7,
+          "duplicates_removed": 2,
+          "revenue_by_region": {
+            "east": 380.0,
+            "north": 1250.25,
+            "south": 250.5,
+            "west": 42.1
+          },
+          "total_revenue": 1922.85
+        },
+        "got": {
+          "rows_valid": 7,
+          "rows_dropped": 7,
+          "duplicates_removed": 2,
+          "revenue_by_region": {
+            "east": 380,
+            "north": 1250.25,
+            "south": 250.5,
+            "west": 42.1
+          },
+          "total_revenue": 1922.85
+        },
+        "problems": []
+      },
+      "tap_calls": 5,
+      "tap_cost_usd": 0.0,
+      "tap_input_tokens": 20069,
+      "tap_output_tokens": 2596
+    },
+    {
+      "run_id": "20261210T153018Z",
+      "agent": "opencode",
+      "task": "t01",
+      "rep": 2,
+      "model": "deepseek-v4-pro",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 35.1,
+      "passed": true,
+      "verifier": {
+        "passed": true,
+        "visible_ok": true,
+        "hidden_ok": true,
+        "tamper": [],
+        "visible_tail": "test_subtotal (test_catalog.TestCatalog.test_subtotal) ... ok\ntest_basic (test_pricing.TestPricing.test_basic) ... ok\ntest_tax_after_discount (test_pricing.TestPricing.test_tax_after_discount) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n",
+        "hidden_tail": "test_all (_hidden_t01.TestHiddenPricing.test_all) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n"
+      },
+      "tap_calls": 0,
+      "tap_cost_usd": 0.0,
+      "tap_input_tokens": 0,
+      "tap_output_tokens": 0
+    },
+    {
+      "run_id": "20261210T153018Z",
+      "agent": "opencode",
+      "task": "t02",
+      "rep": 2,
+      "model": "deepseek-v4-pro",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 58.97,
+      "passed": true,
+      "verifier": {
+        "passed": true,
+        "expected": {
+          "rows_valid": 7,
+          "rows_dropped": 7,
+          "duplicates_removed": 2,
+          "revenue_by_region": {
+            "east": 380.0,
+            "north": 1250.25,
+            "south": 250.5,
+            "west": 42.1
+          },
+          "total_revenue": 1922.85
+        },
+        "got": {
+          "rows_valid": 7,
+          "rows_dropped": 7,
+          "duplicates_removed": 2,
+          "revenue_by_region": {
+            "north": 1250.25,
+            "south": 250.5,
+            "east": 380.0,
+            "west": 42.1
+          },
+          "total_revenue": 1922.85
+        },
+        "problems": []
+      },
+      "tap_calls": 0,
+      "tap_cost_usd": 0.0,
+      "tap_input_tokens": 0,
+      "tap_output_tokens": 0
+    },
+    {
+      "run_id": "20261210T153018Z",
+      "agent": "kilo",
+      "task": "t01",
+      "rep": 2,
+      "model": "deepseek-v4-pro",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 55.68,
+      "passed": true,
+      "verifier": {
+        "passed": true,
+        "visible_ok": true,
+        "hidden_ok": true,
+        "tamper": [],
+        "visible_tail": "test_subtotal (test_catalog.TestCatalog.test_subtotal) ... ok\ntest_basic (test_pricing.TestPricing.test_basic) ... ok\ntest_tax_after_discount (test_pricing.TestPricing.test_tax_after_discount) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n",
+        "hidden_tail": "test_all (_hidden_t01.TestHiddenPricing.test_all) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n"
+      },
+      "tap_calls": 0,
+      "tap_cost_usd": 0.0,
+      "tap_input_tokens": 0,
+      "tap_output_tokens": 0
+    },
+    {
+      "run_id": "20261210T153018Z",
+      "agent": "kilo",
+      "task": "t02",
+      "rep": 2,
+      "model": "deepseek-v4-pro",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 83.62,
+      "passed": true,
+      "verifier": {
+        "passed": true,
+        "expected": {
+          "rows_valid": 7,
+          "rows_dropped": 7,
+          "duplicates_removed": 2,
+          "revenue_by_region": {
+            "east": 380.0,
+            "north": 1250.25,
+            "south": 250.5,
+            "west": 42.1
+          },
+          "total_revenue": 1922.85
+        },
+        "got": {
+          "rows_valid": 7,
+          "rows_dropped": 7,
+          "duplicates_removed": 2,
+          "revenue_by_region": {
+            "north": 1250.25,
+            "south": 250.5,
+            "east": 380.0,
+            "west": 42.1
+          },
+          "total_revenue": 1922.85
+        },
+        "problems": []
+      },
+      "tap_calls": 0,
+      "tap_cost_usd": 0.0,
+      "tap_input_tokens": 0,
+      "tap_output_tokens": 0
+    },
+    {
+      "run_id": "20261210T153018Z",
+      "agent": "pi",
+      "task": "t01",
+      "rep": 2,
+      "model": "deepseek-v4-pro",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 24.27,
+      "passed": true,
+      "verifier": {
+        "passed": true,
+        "visible_ok": true,
+        "hidden_ok": true,
+        "tamper": [],
+        "visible_tail": "test_subtotal (test_catalog.TestCatalog.test_subtotal) ... ok\ntest_basic (test_pricing.TestPricing.test_basic) ... ok\ntest_tax_after_discount (test_pricing.TestPricing.test_tax_after_discount) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n",
+        "hidden_tail": "test_all (_hidden_t01.TestHiddenPricing.test_all) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nOK\n"
+      },
+      "tap_calls": 6,
+      "tap_cost_usd": 0.0,
+      "tap_input_tokens": 19413,
+      "tap_output_tokens": 755
+    },
+    {
+      "run_id": "20261210T153018Z",
+      "agent": "pi",
+      "task": "t02",
+      "rep": 2,
+      "model": "deepseek-v4-pro",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 29.94,
+      "passed": true,
+      "verifier": {
+        "passed": true,
+        "expected": {
+          "rows_valid": 7,
+          "rows_dropped": 7,
+          "duplicates_removed": 2,
+          "revenue_by_region": {
+            "east": 380.0,
+            "north": 1250.25,
+            "south": 250.5,
+            "west": 42.1
+          },
+          "total_revenue": 1922.85
+        },
+        "got": {
+          "rows_valid": 7,
+          "rows_dropped": 7,
+          "duplicates_removed": 2,
+          "revenue_by_region": {
+            "north": 1250.25,
+            "south": 250.5,
+            "east": 380.0,
+            "west": 42.1
+          },
+          "total_revenue": 1922.85
+        },
+        "problems": []
+      },
+      "tap_calls": 7,
+      "tap_cost_usd": 0.0,
+      "tap_input_tokens": 26917,
+      "tap_output_tokens": 1997
+    }
+  ]
+}

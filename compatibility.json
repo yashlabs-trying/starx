@@ -1,0 +1,20 @@
+{
+  "schema": "baton.compatibility.v1",
+  "generated": "2026-12-10",
+  "verified_on_host": ["opencode", "kilo", "pi"],
+  "blocked": { "goose": "host Application Control policy blocks goose.exe", "hermes": "repo ~1.68GB not installed" },
+  "agents": {
+    "opencode": { "version": "1.19.0", "benchmarked": true, "go_gateway": "native", "needs_session_header_self": true, "headless": "opencode run", "custom_provider": "opencode.json provider block", "plugin_hooks": true, "mcp": true },
+    "kilo": { "version": "7.8.40", "benchmarked": true, "go_gateway": "native", "needs_session_header_self": true, "headless": "kilo run", "custom_provider": "config provider block", "plugin_hooks": true, "mcp": true },
+    "pi": { "version": "0.73.1", "benchmarked": true, "go_gateway": "via tap only", "needs_session_header_self": false, "headless": "pi -p", "custom_provider": "extension registerProvider", "plugin_hooks": true, "mcp": "via extensions" },
+    "goose": { "version": "blocked", "benchmarked": false, "go_gateway": "unknown", "headless": "unknown", "custom_provider": "OpenAI-compatible (expected)", "plugin_hooks": "MCP-centric", "mcp": true },
+    "hermes": { "version": "not installed", "benchmarked": false, "go_gateway": "unknown", "headless": "unknown", "custom_provider": "OpenAI-compatible (expected)", "plugin_hooks": "unknown", "mcp": true }
+  },
+  "opportunity_coverage": {
+    "openai_compatible_baseurl_interception": { "coverage": "broad", "agents_verified": ["opencode","kilo","pi"], "agents_by_design": ["goose","hermes"] },
+    "context_cache_optimisation": { "coverage": "common", "agents_verified": ["pi"], "agents_by_design": ["opencode","kilo"] },
+    "duplicate_read_cache": { "coverage": "common", "agents_observed": ["opencode","kilo","pi"] },
+    "shell_adaptation": { "coverage": "common", "agents_observed": ["opencode","kilo","pi"] },
+    "parallel_tool_execution": { "coverage": "agent_specific", "note": "hook-level only, not universal" }
+  }
+}

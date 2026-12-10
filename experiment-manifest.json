@@ -1,0 +1,44 @@
+{
+  "generated": "2026-12-10T15:42:24+00:00",
+  "experiment": "starx local diagnostic matrix",
+  "agents_benchmarked": [
+    "kilo",
+    "opencode",
+    "pi"
+  ],
+  "agents_blocked": [
+    "goose",
+    "hermes"
+  ],
+  "tasks": [
+    "t01_repo_bugfix",
+    "t02_data_reconcile"
+  ],
+  "matrix": "19 runs",
+  "model": "deepseek-v4-pro",
+  "gateway": "https://opencode.ai/inference/go/openai/v1",
+  "instrumentation": [
+    "provider-tap (model-level)",
+    "process wall clock",
+    "independent verifiers",
+    "test-tamper hashing"
+  ],
+  "verifiers": {
+    "t01": "verifiers/verify_t01.py",
+    "t02": "verifiers/verify_t02.py"
+  },
+  "run_root": "experiments/runs/",
+  "env": {
+    "node": "26.7.0",
+    "python": "3.13",
+    "go": "present",
+    "gh": "authenticated"
+  },
+  "limitations": [
+    "Only 3 of 5 agents executed (goose blocked by host policy; hermes repo too large to install in-session).",
+    "Tasks are intentionally small/local diagnostics, not the full 5 hard workloads.",
+    "opencode/kilo ran native opencode-go (no per-request tap telemetry); pi ran through the tap (full telemetry).",
+    "Go is a flat subscription; list_cost is a metered equivalent, not a per-run charge.",
+    "n=3-4 per cell; insufficient for p95 or definitive claims."
+  ]
+}

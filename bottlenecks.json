@@ -1,0 +1,107 @@
+{
+  "schema": "baton.bottlenecks.v1",
+  "generated": "2026-12-10",
+  "note": "severity and controllability are scoped to the two executed local tasks; measured values from traces/raw/requests.jsonl and experiments/runs/*",
+  "bottlenecks": [
+    {
+      "id": "B1",
+      "name": "Hosted inference latency dominates",
+      "category": "model_consumption",
+      "severity": "critical",
+      "measured": { "median_ttft_ms": 2536.9, "mean_ttft_ms": 2894.5, "max_single_call_s": 10.05, "reasoning_tokens_on_slow_call": 718 },
+      "externally_controllable": false,
+      "evidence": ["traces/raw/requests.jsonl"],
+      "confidence": "measured"
+    },
+    {
+      "id": "B2",
+      "name": "Multi-turn loop amplification",
+      "category": "runtime",
+      "severity": "high",
+      "measured": { "pi_calls_per_task": "5-7", "pi_total_calls_6_runs": 36 },
+      "externally_controllable": "partial",
+      "evidence": ["experiments/runs", "traces/raw/requests.jsonl"],
+      "confidence": "measured"
+    },
+    {
+      "id": "B3",
+      "name": "Context growth within a task",
+      "category": "context",
+      "severity": "medium-high",
+      "measured": { "pi_prompt_tokens_growth": "3005 -> 5326" },
+      "externally_controllable": true,
+      "evidence": ["traces/raw/requests.jsonl"],
+      "confidence": "measured"
+    },
+    {
+      "id": "B4",
+      "name": "Provider prompt cache under-utilisation",
+      "category": "context",
+      "severity": "high",
+      "measured": { "cache_read_tokens": 33088, "input_tokens": 134729, "cache_hit_fraction": 0.246 },
+      "externally_controllable": true,
+      "evidence": ["traces/raw/requests.jsonl"],
+      "confidence": "measured"
+    },
+    {
+      "id": "B5",
+      "name": "Oversized/repeated tool output in context",
+      "category": "tool",
+      "severity": "medium-high",
+      "observed": ["Get-ChildItem -Recurse -File incl __pycache__", "re-read of tests/__init__", "kilo re-read result.json"],
+      "externally_controllable": true,
+      "evidence": ["experiments/runs/20261210T153018Z/opencode-t01-r1/agent.stderr.txt", "experiments/runs/20261210T153018Z/kilo-t02-r1/agent.stderr.txt"],
+      "confidence": "observed"
+    },
+    {
+      "id": "B6",
+      "name": "Shell/host mismatch (POSIX vs PowerShell)",
+      "category": "runtime",
+      "severity": "medium",
+      "observed": ["python3 -> Windows Store stub failure (kilo t02)", "PowerShell cmdlets used as shell"],
+      "externally_controllable": true,
+      "evidence": ["experiments/runs/20261210T153018Z/kilo-t02-r1/agent.stderr.txt"],
+      "confidence": "observed"
+    },
+    {
+      "id": "B7",
+      "name": "Duplicate/redundant reads",
+      "category": "tool",
+      "severity": "medium",
+      "observed": ["read after recursive listing", "re-read just-written result.json"],
+      "externally_controllable": true,
+      "evidence": ["experiments/runs/20261210T153018Z"],
+      "confidence": "observed"
+    },
+    {
+      "id": "B8",
+      "name": "Heavier fork runtime overhead (Kilo vs OpenCode)",
+      "category": "agent_architecture",
+      "severity": "medium",
+      "measured": { "kilo_median_s": 58.15, "opencode_median_s": 35.1, "ratio": 1.66, "kilo_max_s": 107.16 },
+      "externally_controllable": false,
+      "evidence": ["results.csv", "experiments/runs"],
+      "confidence": "measured"
+    },
+    {
+      "id": "B9",
+      "name": "No observed parallel independent tool execution",
+      "category": "tool",
+      "severity": "low_on_these_tasks",
+      "observed": ["sequential reads in all agents"],
+      "externally_controllable": "per_agent_hook",
+      "evidence": ["experiments/runs"],
+      "confidence": "observed/hypothesis"
+    },
+    {
+      "id": "B10",
+      "name": "Third-party agents blocked by x-opencode-session requirement",
+      "category": "external_integration",
+      "severity": "medium",
+      "measured": { "pi_direct_go_status": 400, "pi_via_tap_status": 200 },
+      "externally_controllable": true,
+      "evidence": ["reports/architecture/pi.md", "provider-tap/tap.py"],
+      "confidence": "measured"
+    }
+  ]
+}

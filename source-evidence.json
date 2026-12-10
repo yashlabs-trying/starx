@@ -1,0 +1,14 @@
+{
+  "schema": "baton.source_evidence.v1",
+  "generated": "2026-12-10",
+  "items": [
+    { "agent": "opencode", "repo": "anomalyco/opencode", "sha": "da5e8f154c3dd382ac84016bd6efefdeb9ca3f47", "claim": "opencode-go base URL and session-header requirement", "evidence_type": "runtime+config", "path": "~/.cache/opencode/models.json", "detail": "api=https://opencode.ai/inference/go/openai/v1; missing x-opencode-session -> 400", "confidence": "measured" },
+    { "agent": "opencode", "repo": "anomalyco/opencode", "sha": "da5e8f154c3dd382ac84016bd6efefdeb9ca3f47", "claim": "CLI command surface (run/serve/mcp/plugin/session/db)", "evidence_type": "runtime", "path": "profiles/opencode-help.txt", "confidence": "measured" },
+    { "agent": "kilo", "repo": "Kilo-Org/kilocode", "sha": "ab82cc1e44dedcca6280cf30f57e539e9ffa266b", "claim": "OpenCode-derived CLI superset", "evidence_type": "runtime", "path": "profiles/kilo-help.txt", "confidence": "measured" },
+    { "agent": "kilo", "repo": "Kilo-Org/kilocode", "sha": "ab82cc1e44dedcca6280cf30f57e539e9ffa266b", "claim": "python3 stub failure + self-introduced bug/fix turn", "evidence_type": "runtime", "path": "experiments/runs/20261210T153018Z/kilo-t02-r1/agent.stderr.txt", "confidence": "measured" },
+    { "agent": "pi", "repo": "earendil-works/pi", "installed_package": "@mariozechner/pi-coding-agent", "installed_version": "0.73.1", "sha_reference": "954f668ed9ba90b875d667bf08e1a04029237d2f", "claim": "custom provider via extension; default tool set; session storage", "evidence_type": "runtime+help", "path": "profiles/pi-help.txt", "note": "installed package differs from brief's earendil-works/pi", "confidence": "measured" },
+    { "agent": "pi", "repo": "earendil-works/pi", "claim": "context growth and cache-hit fraction", "evidence_type": "trace", "path": "traces/raw/requests.jsonl", "detail": "prompt tokens 3005->5326; cache_read 33088/134729", "confidence": "measured" },
+    { "agent": "hermes", "repo": "NousResearch/hermes-agent", "sha": "b9a2fbea71ba5c75f98137e6a733c3f0f9a119dd", "claim": "not installed; repo ~1.68GB", "evidence_type": "api", "detail": "gh api size=1678502KB; partial clone only .git", "confidence": "measured" },
+    { "agent": "goose", "repo": "aaif-goose/goose", "sha": "1e8021b9d08d997240476e260dbf1ffa71e63626", "claim": "executable blocked by host Application Control policy", "evidence_type": "runtime", "detail": "Program 'goose.exe' failed to run: An Application Control policy has blocked this file", "confidence": "measured" }
+  ]
+}

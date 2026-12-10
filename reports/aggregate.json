@@ -1,0 +1,171 @@
+{
+  "cells": {
+    "kilo/t01": {
+      "n": 3,
+      "passed": 3,
+      "pass_rate": 1.0,
+      "median_s": 51.02,
+      "min_s": 44.01,
+      "max_s": 55.68,
+      "durations_s": [
+        51.02,
+        44.01,
+        55.68
+      ]
+    },
+    "kilo/t02": {
+      "n": 3,
+      "passed": 3,
+      "pass_rate": 1.0,
+      "median_s": 83.62,
+      "min_s": 60.62,
+      "max_s": 107.16,
+      "durations_s": [
+        60.62,
+        107.16,
+        83.62
+      ]
+    },
+    "opencode/t01": {
+      "n": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "median_s": 34.34,
+      "min_s": 28.09,
+      "max_s": 40.1,
+      "durations_s": [
+        28.09,
+        40.1,
+        33.58,
+        35.1
+      ]
+    },
+    "opencode/t02": {
+      "n": 3,
+      "passed": 3,
+      "pass_rate": 1.0,
+      "median_s": 38.22,
+      "min_s": 34.96,
+      "max_s": 58.97,
+      "durations_s": [
+        38.22,
+        34.96,
+        58.97
+      ]
+    },
+    "pi/t01": {
+      "n": 3,
+      "passed": 3,
+      "pass_rate": 1.0,
+      "median_s": 27.75,
+      "min_s": 24.27,
+      "max_s": 41.97,
+      "durations_s": [
+        41.97,
+        27.75,
+        24.27
+      ]
+    },
+    "pi/t02": {
+      "n": 3,
+      "passed": 3,
+      "pass_rate": 1.0,
+      "median_s": 36.93,
+      "min_s": 29.94,
+      "max_s": 42.4,
+      "durations_s": [
+        36.93,
+        42.4,
+        29.94
+      ]
+    }
+  },
+  "by_agent": {
+    "kilo": {
+      "n": 6,
+      "passed": 6,
+      "pass_rate": 1.0,
+      "median_s": 58.15,
+      "min_s": 44.01,
+      "max_s": 107.16,
+      "tap_calls_total": 0,
+      "tap_input_tokens": 0,
+      "tap_output_tokens": 0
+    },
+    "opencode": {
+      "n": 7,
+      "passed": 7,
+      "pass_rate": 1.0,
+      "median_s": 35.1,
+      "min_s": 28.09,
+      "max_s": 58.97,
+      "tap_calls_total": 0,
+      "tap_input_tokens": 0,
+      "tap_output_tokens": 0
+    },
+    "pi": {
+      "n": 6,
+      "passed": 6,
+      "pass_rate": 1.0,
+      "median_s": 33.44,
+      "min_s": 24.27,
+      "max_s": 42.4,
+      "tap_calls_total": 36,
+      "tap_input_tokens": 132159,
+      "tap_output_tokens": 11379
+    }
+  },
+  "by_task": {
+    "t01": {
+      "n": 10,
+      "passed": 10,
+      "pass_rate": 1.0,
+      "median_s": 37.6,
+      "min_s": 24.27,
+      "max_s": 55.68,
+      "durations_s": [
+        28.09,
+        40.1,
+        51.02,
+        41.97,
+        33.58,
+        44.01,
+        27.75,
+        35.1,
+        55.68,
+        24.27
+      ]
+    },
+    "t02": {
+      "n": 9,
+      "passed": 9,
+      "pass_rate": 1.0,
+      "median_s": 42.4,
+      "min_s": 29.94,
+      "max_s": 107.16,
+      "durations_s": [
+        38.22,
+        60.62,
+        36.93,
+        34.96,
+        107.16,
+        42.4,
+        58.97,
+        83.62,
+        29.94
+      ]
+    }
+  },
+  "tap_telemetry": {
+    "total_requests": 123,
+    "ok_requests": 39,
+    "avg_ttft_ms": 2894.5,
+    "median_ttft_ms": 2536.9,
+    "total_input_tokens": 134729,
+    "total_output_tokens": 11404,
+    "total_reasoning_tokens": 5328,
+    "total_cache_read_tokens": 33088,
+    "cache_hit_fraction_of_input": 0.246,
+    "total_list_cost_usd": 0.090391
+  }
+}

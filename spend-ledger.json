@@ -1,0 +1,19 @@
+{
+  "generated": "2026-12-10T15:42:24+00:00",
+  "billing_mode": "OpenCode Go subscription (flat allowance)",
+  "marginal_charge_usd": 0.0,
+  "note": "Model access is a flat OpenCode Go subscription; list-cost shown is the metered equivalent, not an amount charged per run.",
+  "requests_observed": 39,
+  "total_input_tokens": 134729,
+  "total_output_tokens": 11404,
+  "total_reasoning_tokens": 5328,
+  "total_cache_read_tokens": 33088,
+  "cache_hit_fraction_of_input": 0.2456,
+  "avg_ttft_ms": 2894.5,
+  "median_ttft_ms": 2536.9,
+  "list_cost_equivalent_usd": 0.090391,
+  "caps": {
+    "MAX_TOTAL_SPEND_USD": 5,
+    "MAX_RUN_SPEND_USD": 1
+  }
+}
